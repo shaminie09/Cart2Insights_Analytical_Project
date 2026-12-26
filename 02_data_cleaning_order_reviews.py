@@ -1,0 +1,13 @@
+import pandas as pd
+df = pd.read_csv(r"C:/Users/Admin/Documents/Shamini/Project1/Data/Raw Data/olist_order_reviews_dataset.csv",encoding='utf-8')
+print(df.duplicated().sum())
+df = df.drop_duplicates()
+print("Duplicates completed")
+print(df.isnull().sum())
+print("checking null value")
+df.columns = df.columns.str.strip()
+print(df.info())
+print("Data type")
+print(df.shape)
+print(df.describe())
+df.to_csv(r"C:/Users/Admin/Documents/Shamini/Project1/Data/Cleaned Data/Order_reviews_Cleaned.csv",index=False)

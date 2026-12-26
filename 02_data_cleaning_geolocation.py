@@ -1,0 +1,13 @@
+import pandas as pd
+df = pd.read_csv(r"C:/Users/Admin/Documents/Shamini/Project1/Data/Raw Data/olist_geolocation_dataset.csv",encoding='cp1252')
+print(df.duplicated().sum())
+df = df.drop_duplicates()
+print("Duplicates completed")
+print(df.isnull().sum())
+print("checking null value")
+df.columns = df.columns.str.strip()
+print(df.info())
+print("Data type")
+print(df.shape)
+df.to_csv(r"C:/Users/Admin/Documents/Shamini/Project1/Data/Cleaned Data/Geolocation_Cleaned.csv",index=False)
+print("Execution end")

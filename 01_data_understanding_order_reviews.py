@@ -1,0 +1,11 @@
+import pandas as pd
+df = pd.read_csv(r"C:/Users/Admin/Documents/Shamini/Project1/Data/RawData/olist_order_reviews_dataset.csv",encoding='cp1252')
+print(df.head())
+print(df.tail())
+print(df.shape)
+print(df.columns.to_list())
+print(df.info())
+print(df.describe())
+print(df.isnull().sum())
+print(df.duplicated().sum())
+print(df.nunique())
